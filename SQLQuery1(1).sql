@@ -1,0 +1,10 @@
+CREATE TABLE Veiculo (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Placa NVARCHAR(10) NOT NULL,
+    Modelo NVARCHAR(50) NOT NULL,
+    Proprietario NVARCHAR(100) NOT NULL,
+    Entrada DATETIME NOT NULL,
+    Saida DATETIME NULL,
+    VagaId INT NOT NULL
+);
+
